@@ -1,0 +1,22 @@
+<nav-bar title="洗衣机列表" show-back="{{true}}" bind:back="onNavBack"></nav-bar>
+
+<view class="laundry-container">
+  <view class="laundry-list">
+    <view wx:for="{{laundryList}}" wx:key="id" class="laundry-item">
+      <view class="laundry-info">
+        <view class="laundry-building">{{item.build}} </view>
+        <view class="laundry-floor">{{item.floor}}</view>
+        <view class="laundry-number">洗衣机 {{item.nickNum}}</view>
+      </view>
+
+      <view>
+
+        <view class="open-lock-button" data-deviceId='{{item.deviceId}}' 
+            data-code="1"
+            data-id="{{id}}" hover-class="open-lock-button-hover" bind:tap="onOpenLock">点击开锁</view>
+      </view>
+
+      <!-- <button class="unlock-btn" data-id="{{id}}" bindtap="unlockMachine" >点击开锁</button> -->
+    </view>
+  </view>
+</view>

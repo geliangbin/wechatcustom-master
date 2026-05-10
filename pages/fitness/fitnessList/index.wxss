@@ -1,0 +1,157 @@
+/* pages/laundry/laundryList/index.wxss */
+
+/* 整体容器 */
+.laundry-container {
+  padding: 20rpx;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* 列表容器 */
+.laundry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+/* 洗衣机项目 */
+.laundry-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx;
+  background-color: #ffffff;
+  border-radius: 12rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.laundry-item:hover {
+  transform: translateY(-2rpx);
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.12);
+}
+
+/* 洗衣机信息 */
+.laundry-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+
+/* 楼栋信息 */
+.laundry-building {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+/* 楼层信息 */
+.laundry-floor {
+  font-size: 28rpx;
+  color: #666666;
+}
+
+/* 洗衣机编号 */
+.laundry-number {
+  font-size: 24rpx;
+  color: #999999;
+}
+
+/* 状态标签 */
+.laundry-status {
+  display: inline-block;
+  padding: 4rpx 12rpx;
+  border-radius: 16rpx;
+  font-size: 20rpx;
+  font-weight: 500;
+  margin-top: 4rpx;
+}
+
+/* 空闲状态 */
+.status-free {
+  background-color: #e6f7ee;
+  color: #00c48c;
+}
+
+/* 使用中状态 */
+.status-busy {
+  background-color: #fff1f0;
+  color: #ff4d4f;
+}
+
+/* 开锁按钮 */
+.unlock-btn {
+  align-items: center;
+  text-align: center;
+  width: 140rpx;
+  height: 120rpx;
+  line-height: 120rpx;
+  background-color: #1890ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 8rpx;
+  font-size: 44rpx;
+  font-weight: 900;
+  transition: all 0.2s ease;
+}
+
+.unlock-btn:hover:not([disabled]) {
+  background-color: #40a9ff;
+}
+
+.unlock-btn:active:not([disabled]) {
+  background-color: #096dd9;
+  transform: scale(0.98);
+}
+
+/* 禁用状态 */
+.unlock-btn[disabled] {
+  background-color: #d9d9d9;
+  color: #ffffff;
+  cursor: not-allowed;
+}
+
+
+.open-lock-button {
+  padding-top: 20rpx;
+  padding-bottom: 20rpx;
+  color: white;
+  width: 300rpx;
+  /* background-color: #3F74F8; */
+  background-color: #6de5ab;
+  text-align: center;
+  font-size: 34rpx;
+  font-weight: bold;
+  border-radius: 20rpx;
+  font-weight: 600;
+}
+
+.open-lock-button-hover {
+  /* background-color: #214DBA; */
+  background-color: #6de5ab;
+  transform: scale(0.98);
+}
+
+
+
+/* 响应式调整 */
+@media (max-width: 375px) {
+  .laundry-item {
+    padding: 20rpx;
+  }
+  
+  .laundry-building {
+    font-size: 28rpx;
+  }
+  
+  .laundry-floor {
+    font-size: 24rpx;
+  }
+  
+  .unlock-btn {
+    width: 100rpx;
+    height: 80rpx;
+    line-height: 40rpx;
+    font-size: 36rpx;
+  }
+}

@@ -1,0 +1,406 @@
+/* pages/subPage/publicPage/publicPage.wxss */
+
+page{
+  height: 100%;
+  overflow: auto;
+  overflow-y: auto;
+  background: linear-gradient(to bottom, #DAE5FF, #F5F7FB,#F5F7FB);
+}
+
+.swiper-background {
+  align-items: center;
+}
+
+.lock-room-title {
+  font-size: 64rpx;
+  color: #303336;
+  font-weight: 600;
+}
+/* 临时密码 */
+.password-background {
+  width: 542rpx;
+  height: 542rpx;
+  border-radius: 100%;
+  background-color: white;
+  align-items: center;
+  /* padding: 28rpx 28rpx; */
+  margin-top: 30rpx;
+}
+
+.password-background-border {
+  width: 484rpx;
+  height: 484rpx;
+  border-radius: 100%;
+  background-color: white;
+  border: 2rpx solid #E9EDF6;
+  margin-top: 28rpx;
+  margin-left: 28rpx;
+  /* 实现垂直，水平居中 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qrcode-background {
+  border: 8rpx solid #3F74F8; 
+  width: 300rpx; 
+  height: 300rpx; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  border-radius: 40rpx;
+}
+
+.qrcode-tips {
+  font-size: 40rpx;
+  color: #3F74F8;
+  font-weight: 600;
+}
+
+.button-bar {
+  /* width: 50%; */
+  font-size: 34rpx;
+  background-color: white;
+  font-weight: 600;
+  padding-top:16rpx;
+  padding-bottom: 16rpx;
+  padding-left: 50rpx;
+  padding-right: 50rpx;
+  /* height: 50px; */
+  border-radius: 50rpx;
+  align-items: center;
+  text-align: center;
+  border: 2rpx solid #D7E2FF;
+  margin-left: 16rpx;
+  margin-right: 16rpx;
+}
+
+
+
+
+
+
+
+/* Tab */
+.tab {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30rpx;
+
+  /* position: fixed; */
+}
+
+.tab-item {
+  font-size: 32rpx;
+  color: #999;
+  margin: 0 60rpx;
+  padding-bottom: 10rpx;
+  align-items: center;
+  text-align: center;
+}
+
+.tab-item.active {
+  color: #333;
+  font-weight: bold;
+  position: relative;
+}
+
+.tab-item.active::after {
+  content: '';
+  width: 40rpx;
+  height: 6rpx;
+  background: #4b6bff;
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  border-radius: 3rpx;
+}
+
+.blue-line {
+  width: 120rpx;      /* 横条长度，可按需要微调 */
+  height: 12rpx;      /* 横条厚度 */
+  background-color: #3f6cff; /* 蓝色 */
+  border-radius: 6rpx;
+  margin: 20rpx auto 0; /* 居中 */
+}
+
+
+
+
+
+/* 列表 */
+.list {
+  padding: 0 20rpx;
+
+  
+}
+
+.item{
+  background-color: #FFF;
+  padding: 20rpx;
+  border-radius: 20rpx;
+ 
+}
+
+.ta-item{
+  justify-content: space-between; /* 左右分开 */
+  display: flex;
+  line-height: 60rpx;
+}
+
+.right{
+  color: #999;
+}
+
+.btn{
+  position: fixed;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		z-index: 1;
+		background-color: #f6f6f6;
+		height: 150rpx;
+}
+
+
+
+/* 按钮容器 */
+.btn-row {
+  display: flex;
+  justify-content: space-between; 
+  padding: 24rpx 40rpx;
+  box-sizing: border-box;
+  gap: 54rpx; 
+}
+
+
+/* 左边按钮（浅色） */
+.btn-cancel {
+  margin-right: 24rpx;
+  background: #f5f6f8;
+  color: #333;
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+
+  border-radius: 16rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+}
+
+/* 右边按钮（主按钮） */
+.btn-confirm {
+  background: linear-gradient(135deg, #307fc4, #00f2fe);
+  color: #ffffff;
+  box-shadow: 0 10rpx 20rpx rgba(79, 172, 254, 0.35);
+
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+
+  border-radius: 16rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+}
+
+
+.btn-confirm1 {
+  background: linear-gradient(135deg, #ebd408, #ec7009);
+  color: #ffffff;
+  box-shadow: 0 10rpx 20rpx rgba(79, 172, 254, 0.35);
+
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+
+  border-radius: 16rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+}
+
+
+
+
+
+/* 背景遮罩 */
+/* 遮罩 */
+.mask{
+  position: fixed;
+  left:0;
+  right:0;
+  top:0;
+  bottom:0;
+
+  background: rgba(0,0,0,0.35);
+  padding: 40rpx;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* 弹窗 */
+.dialog{
+  width:640rpx;
+  background:#f5f5f5;
+  border-radius:32rpx;
+  padding:70rpx 50rpx 60rpx;
+  text-align:center;
+}
+
+/* NFC图标 */
+.nfc-icon{
+  position:relative;
+  width:120rpx;
+  height:120rpx;
+  margin:0 auto 30rpx;
+}
+
+/* N字 */
+.nfc-text{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  font-size:60rpx;
+  color:#4c6ef5;
+  font-weight:bold;
+}
+
+/* 波纹 */
+.nfc-wave{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:100rpx;
+  height:100rpx;
+  border:4rpx solid #4c6ef5;
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  opacity:.6;
+  animation:wave 2s infinite;
+}
+
+.nfc-wave.delay{
+  animation-delay:1s;
+}
+
+/* 波纹动画 */
+@keyframes wave{
+  0%{
+    transform:translate(-50%,-50%) scale(0.6);
+    opacity:.6;
+  }
+  100%{
+    transform:translate(-50%,-50%) scale(1.4);
+    opacity:0;
+  }
+}
+
+/* 标题 */
+.title{
+  font-size:38rpx;
+  font-weight:600;
+  color:#333;
+  margin-bottom:20rpx;
+}
+
+/* 描述 */
+.desc{
+  font-size:28rpx;
+  color:#999;
+  margin-bottom:60rpx;
+}
+.descText{
+  font-size:28rpx;
+  color: red;
+  margin-bottom:20rpx;
+}
+
+/* 关闭按钮 */
+.close-btn{
+  width:100%;
+  height:88rpx;
+  line-height:88rpx;
+  border-radius:44rpx;
+
+  border:2rpx solid #d9d9d9;
+  background:#f2f2f2;
+
+  font-size:32rpx;
+  color:#333;
+}
+
+/* 按下效果 */
+.close-btn:active{
+  background:#e6e6e6;
+}
+
+
+
+.nfc-popup {
+  padding: 30rpx;
+  border-radius: 16rpx;
+  text-align: center;
+}
+
+.nfc-header {
+  margin-bottom: 20rpx;
+}
+
+.nfc-title {
+  font-size: 42rpx;
+  color: #4A90E2;
+  font-weight: bold;
+}
+
+.nfc-subtitle {
+  font-size: rpx;
+  margin-top: 10rpx;
+}
+
+.nfc-tip {
+  font-size:34rpx;
+  color: #888;
+  margin-top: 8rpx;
+}
+
+.nfc-info {
+  margin: 20rpx 0;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 8rpx 0;
+  font-size: 35rpx;
+}
+
+.info-label {
+  color: #333;
+}
+
+.info-value {
+  color: #4A90E2;
+  font-weight: bold;
+}
+
+
+
+
+
